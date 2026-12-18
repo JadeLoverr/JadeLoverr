@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <div align="center">
-<img src="https://files.catbox.moe/wpg081.png" width="300px">
   </p>
-<img src="https://files.catbox.moe/apqa49.png" width="200px">
+<img src="https://files.catbox.moe/05xvsk.png" width="200px">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=C4BEC3&width=435&lines=I+swear+I'll+save+you!+;I'll+do+whatever+it+takes+to+keep+you+safe;I'll+come+back+again+and+again+and+again;I'll+save+you%2C+I+swear!" width="290px">
 </div>
 <p align="center">
-    <a href="https://jadeloverr.straw.page">strwpage</a>  ㅤ <a href="https://rentry.co/jadeloverr">rentry</a>  ㅤ <a href="jadeloverr.atabook.org">atabook</a> ㅤ<a href="https://jadeloverr.carrd.co">carrd</a>
+    <a href="https://tsuheartsu.straw.page">strwpage</a>  ㅤ <a href="https://rentry.co/maytsukko">rentry</a>  ㅤ <a href="jadeloverr.atabook.org">atabook</a>
 </p>
 <p align="center">
-  wip  ㅤ✧ <img src="https://files.catbox.moe/ymr2jx.gif" width="15" style="vertical-align: middle;">   ✧ ㅤwip
+ ֺּׅ𓏽ㅤ ❪ㅤᶻ 𝗓 𐰁˳ㅤ❫ ㅤ𓏽✙⃨
 </p>
